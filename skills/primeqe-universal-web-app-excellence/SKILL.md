@@ -1,8 +1,8 @@
 ---
 name: primeqe-universal-web-app-excellence
-description: Apply PrimeQE's portfolio-wide engineering, UX, QA, accessibility, security, routing, data quality, branding and deployment standards to every app change.
+description: Apply VaultQE's portfolio-wide engineering, UX, QA, accessibility, security, routing, data quality, branding and deployment standards to every app change.
 ---
-# PrimeQE Universal Web App Excellence
+# VaultQE Universal Web App Excellence
 Mandatory during development, code review, bug fixes, refactoring and releases. Preserve existing app features, URLs, users' data, saved progress, schedules, counters, integrations and history. Do not simulate functionality.
 
 ## P0 release blockers
